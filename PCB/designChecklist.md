@@ -23,6 +23,7 @@
 * There's a frame around the schematic
 * It's clear where your power is coming from and what the power requirements are (V/I)
 * Data flow (inputs, outputs, requirements) are clear and labeled
+* If confusion is possible (e.g. on UART lines), add arrows onto nets to show the flow of current or information.  
 * All connectors have text that describes what the off-board connection is. 
 * Route wires at a consistent distance from each other and avoid crossing net wires as possible.
 * Groups of nets above about ≥ 4 nets collected into buses
