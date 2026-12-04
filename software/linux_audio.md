@@ -1,0 +1,34 @@
+# Pipewire
+@DEFAULT_AUDIO_SINK@ and @DEFAULT_AUDIO_SOURCE@ will changeover to internal speaker/mic when the 3.5mm TRRS-jack is removed.
+
+## Read audio volume
+The following settings have been found (audio-sink is speaker output, audio-source is mic input):
+```
+$ wpctl get-volume @DEFAULT_AUDIO_SINK@   
+Volume: 0.45
+$ wpctl get-volume @DEFAULT_AUDIO_SOURCE@
+Volume: 0.23
+```
+
+## Set audio volume
+```
+$ wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.46
+$ wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 0.23
+```
+
+# PulseAudio (legacy)
+## Read audio volume
+```
+$ pactl get-sink-volume alsa_output.pci-0000_00_1f.3.analog-stereo
+Volume: front-left: 29417 /  45% / -20.87 dB,   front-right: 29417 /  45% / -20.87 dB
+        balance 0.00
+$ pactl get-source-volume alsa_input.pci-0000_00_1f.3.analog-stereo
+Volume: front-left: 15267 /  23% / -37.96 dB,   front-right: 15267 /  23% / -37.96 dB
+        balance 0.00
+```
+
+## Set audio volume
+```
+$ pactl set-sink-volume alsa_output.pci-0000_00_1f.3.analog-stereo 51%
+$ pactl set-source-volume alsa_input.pci-0000_00_1f.3.analog-stereo 32%
+```
