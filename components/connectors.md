@@ -56,6 +56,9 @@ Tin-plating
 * Tensility 50-00396
 * CUI SP-3533-01
 
+### 3.5 mm, phone plug male, 4 conductors
+* [Audio Jack - 3.5mm Male TRRS - Plastic - 15mm](https://www.tinytronics.nl/en/cables-and-connectors/connectors/audio/audio-jack-3.5mm-male-trrs-plastic-15mm) : for prototyping purposes
+
 # Wire to board
 
 ## 2.0mm pitch SMD, right angle
