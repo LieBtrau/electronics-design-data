@@ -126,6 +126,7 @@ Applications of ferrite cores: EMI suppression, RF transformers
   * **Don't use ferrite bead above 20% to 30% of its rated current.**  It will saturate and loose its impedance.
   * Ferrite beads only work in their resistive region (turning unwanted RF energy to heat).  This is the region where resistance is maximum and inductance is minimum.
   * When using in multiple stage filters for DCDC converters, put the real inductors closest to the switching converter and ferrite beads further away (WE ANP0044).
+  * ferrite beads are vulnerable to surge currents.  Be careful when placing them on power input lines.
 
 Trilogy of inductors, section "applications" explains where to use what ferrite bead.  The older version of the book on archive.org shows which component values to use.
 
