@@ -39,7 +39,10 @@ wine LTspice64.exe
 .op
 .step temp -40 85 5
 ```
-
+# Show result of transient sweep in dBµV
+* run transient simulation
+* in Plot window -> view FFT
+* plot function : db(mag(V(out)/1u)) and use a linear vertical scale
 
 # Consumed power by component in LTSpice
 [LTspice: Computing the Average or RMS Value of a Trace](https://www.analog.com/en/resources/technical-articles/ltspice-computing-the-average-or-rms-value-of-a-trace.html)
