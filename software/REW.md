@@ -1,3 +1,5 @@
+Be sure to checkout AudMeS as a simpler and more stable alternative to REW.
+
 # Versions
 * REW_linux_no_jre_5_31_3 : doesn't run (correct java jre needs to be installed.  Who still has java jre installed in 2026?)
 * REW_linux_AMD64_5_40_beta_154-api : 
@@ -16,8 +18,8 @@ Preferences > Soundcard > Soundcard Calibration > Calbrate Soundcard...
 2. Output : L
 3. Select input device : Default Device
 4. Input : R
-5. Set output level at 45-50%
-6. Tune the mic input level to about the same level, which will likely be around 25-30% or so.
+5. Set output level at 50%
+6. Tune the mic input level to about the same level, which will likely be around 20-25% or so.
 
 # Measurements
 ## Frequency Response
@@ -25,6 +27,9 @@ Preferences > Soundcard > Soundcard Calibration > Calbrate Soundcard...
 2. Select "SPL"
 3. Set start and end frequency
 4. Check the levels.  -6dBFS on the input is a good compromise between distortion and noise floor.  Adjust the mic level if needed.
+
+## Stepped sine
+1. Open RTA window and select "Stepped sine"
 
 # Reference
 * [#413 Your PC Soundcard is an Oscilloscope, a Signal Generator, and a Spectrum Analyzer (Arta, REW)](https://youtu.be/dX0QkL8xMmE)

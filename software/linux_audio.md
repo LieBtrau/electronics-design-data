@@ -1,3 +1,6 @@
+# AudMeS
+already in Ubuntu package manager
+
 # Pipewire
 @DEFAULT_AUDIO_SINK@ and @DEFAULT_AUDIO_SOURCE@ will changeover to internal speaker/mic when the 3.5mm TRRS-jack is removed.
 
@@ -5,15 +8,15 @@
 The following settings have been found (audio-sink is speaker output, audio-source is mic input):
 ```
 $ wpctl get-volume @DEFAULT_AUDIO_SINK@   
-Volume: 0.45
+Volume: 0.50
 $ wpctl get-volume @DEFAULT_AUDIO_SOURCE@
-Volume: 0.23
+Volume: 0.21
 ```
 
 ## Set audio volume
 ```
-$ wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.46
-$ wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 0.23
+$ wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.50
+$ wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 0.21
 ```
 
 # PulseAudio (legacy)
