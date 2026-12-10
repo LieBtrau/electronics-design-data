@@ -64,9 +64,20 @@
 * Small, low ESR (e.g., ceramic) bypass capacitors on all IC supplies (check datasheet for values)
 * Do not use NP0 for decoupling capacitors, because they have a very low ESR and can cause nasty resonances.  Use X7R instead.
 
+### Ferrite beads
+* Do not place a ferrite bead between the connector and a TVS.  The surge current will destroy it.
+
+### Reset lines
+* For MPU applications, it's beneficial to be able to reset peripherals independently, because :
+  1. reset line is passed into the driver
+  2. for some peripherals, gpio control after reset is critical.  With a single general reset, it can be tricky to get this timing correctly.
+* On open-drain reset lines, always provide a capacitor to GND for noise filtering.
+* Open drain reset outputs of MPU modules can be quite weak.  A buffer is needed to use them as a general reset line.  
+
 ### Power supplies
 * inrush current should be limited (current rating for connectors, power supply feeding your design)
 * on an SMPS, name the switching node "SW_Vx" and feedback node "FB_Vx" (where Vx is the voltage of the supply), so that it's clear what they are and what they do.
+* add a capacitor to GND on power good output for noise filtering.
 
 ### Power supply monitoring
 * System reset should not be allowed to come high before all supplies are within range.
@@ -116,7 +127,8 @@
 * noisy ICs must have a ferrite bead between their power supply and their local decoupling caps.
 * power plane to edge : 
     * add gnd ring on all layers and add via stitching to that ring : every 2mm
-    
+* connector > surge protection > filtering : in that order
+
 # Safety
 * Do you need to include fuses for protection/safety anywhere? Li-Ion needs a fuse.
 * All signals in a connector should be protected against shorting each other out (e.g due to cable being crushed).
