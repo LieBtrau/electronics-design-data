@@ -1,5 +1,14 @@
 # Linux install
-## Version
+## Version 26
+# LTSpice
+sudo apt install winbind
+[Physics Undergraduate Labs : Installing LTspice](https://physicslabs.colorado.edu/courses/phys-3330/resources/ltspice/#linux)
+
+## Default font size in Wine too small
+1. Run winecfg from a terminal and select the Graphics tab. ⁠
+2. Drag the "Screen Resolution" slider to the right until the sample text is readable (try 144–192 DPI for high-resolution displays). ⁠
+
+## Version XVII
 Install version XVII of LTspice.  Later versions work slower and crash often.
 
 When wine got an update, you'll have to remove all of wine, including the .wine folder in your home directory, and reinstall wine.  Then you can reinstall LTspice.
