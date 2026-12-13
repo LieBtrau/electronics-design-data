@@ -7,6 +7,7 @@ sudo apt install --install-recommends kicad
 
 # Preferences
 * For better readability on screens, a sans-serif font, "carlito", is recommended.
+* Reduce RAM usage by disabling KiCad's footprint (and symbol) libraries.
 
 # Useful links
 [Getting started](https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html)
@@ -29,6 +30,10 @@ sudo apt install --install-recommends kicad
 Preferences -> Manage Symbol Libraries -> Global Libraries
 * Make sure all libraries are Active.  That will allow you to copy symbols from them in the symbol editor.
 * Make only #gplm library visible.  That will ensure that in the schematic editor, you can only place parts from that library
+
+## Git plm parts
+See [Github kicad-parts](https://github.com/LieBtrau/kicad-parts).
+In KiCad, make sure the paths are set correctly : Preferences → Configure Paths ...
 
 # Git
 ## Content of .gitignore for KiCad projects:
