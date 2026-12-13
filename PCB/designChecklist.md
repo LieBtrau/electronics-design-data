@@ -14,6 +14,11 @@
 * Pins have correct electrical rule check (ERC) direction (inputs, outputs, passives, etc)
 * Components with symbolic shapes use those shapes (e.g, opamps are triangles)
 
+# Strategy
+Be vigilant for the risk of wanting to do too much with your design or making it too flexible resulting in a too high complexity.
+
+It can be wise to split up your circuit into several boards, especially for circuits where you're still uncertain about.  You can later improve on the sub-circuits without having to reorder and reassemble the full design.
+
 # Visual Design Best Practices
 * Power supplies use supply symbols (not wires) with useful names.
 * Positive supplies point up, ground and negative supplies point down. Always.
@@ -119,6 +124,7 @@
 * Add a **reset button** (or make sure the programmer has one), otherwise you'll end up unplugging and replugging your USB-port or your programmer all the time.
 * **Latchup current protection** by adding NMOS (gates to VCC, sources to the MCU, drains to debug interface pins) and add pull-up resistors on the MCU side (1K for RX input, 100K for TX output).
 * Add **DC voltage level on the signal nets** for discrete analog circuitry to allow for easy design verification.
+* When placing test points on USB-data lines, make sure test point for GND is close by.
 
 # Design for fail
 * Consider over-voltage/ polarity input protection if you or your user can screw this up. eFuse has it all in one package.
