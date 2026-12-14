@@ -63,6 +63,10 @@ It can be wise to split up your circuit into several boards, especially for circ
 * Check the net names very carefully. Some PCB design packages don’t warn you if there are names that are already in use. This can lead to unwanted connections. 
 
 ## Circuit items
+
+### Connectors
+Place M12 connectors at 45° angles.  That makes it possible to mount T-pieces or other hardware without other connectors getting in the way.
+
 ### Capacitors
 * Capacitors have the appropriate voltage (usually ≥ 2x working voltage) and specify dielectric type if necessary
 * Special case capacitors marked with power and tolerance
