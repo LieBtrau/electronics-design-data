@@ -23,5 +23,5 @@ Check out the 3808 family : Diodes PT7M3808, TI TPS3808
 * TPS3808G01DBVR (JLCPCB C19653 : €0.38)
 * PT7M3808G01TAEX (JLCPCB C780887 : €0.50)
 * MP6400DJ-01
-* MIC2790H-04VD6
+* MIC2790H-04VD6 (not functionally compatible to the three source above)
 
