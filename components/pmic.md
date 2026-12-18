@@ -42,30 +42,57 @@
 * [INA238AIDGSR](https://jlcpcb.com/partdetail/TexasInstruments-INA238AIDGSR/C2868250) : 85Vmax, 2.5nA input leakage on analog inputs
   * probably FFF-alternative is ISL28022
 
+# Power Distribution Switches, Load Switch
+* TPS22917
+  * cheap (€0.39)
+  * Vin : 1V to 5.5V
+  * 2 A
+  * 0.5µA Iq ON, 10 nA OFF
+  * reverse current blocking, no input reverse polarity protection
+  * output discharge
+  * inrush current control
+
 # Integrated ideal diode
+## Low voltage, integrated FET
 * LM66100, NID5100GW 
   * Simple and cheap
   * 1.2 V to 5.5 V
   * 1.5 A 
   * input polarity protected
-  * low quiescent current (150nA)
+  * low quiescent current (150nA @ 25 °C, 300 nA over full T-range)
+  * inrush current control
 
   Tie /CE low for reverse polarity protection, but allow for current flow in both directions.  When /CE is high, the device behaves like a normal ideal diode, blocking reverse current flow.
 
-* For higher voltages (>24V), but requires external N-MOSFETs (only starts at 4V):
-  * AP74700QW6-7
-  * LM74700QDBVRQ1, LM74700QDBVTQ1
-  * TPS65R01Q-S6TR-S
-  * NCV68061SNAIT1G : only -18V blocking
+## Higher voltage, external FET(s), including OVLO
+Depending on connection of external FETs: 
+* 2 FETs : reverse polarity + over voltage protection 
+* 1 FET : reverse polarity protection
+* 1 FET : over voltage protection (but power dip will drain capacitor bank)
+
+-Q (low gate drive version) also allows for limiting inrush current by adding external R & C.
+
+* Diodes AP74502, TI LM74502
+
+## Higher voltage, external FET, no OVLO
+For higher voltages (>24V), but requires external N-MOSFETs (only starts at 4V):
+* AP74700QW6-7
+* LM74700QDBVRQ1, LM74700QDBVTQ1
+* TPS65R01Q-S6TR-S
+* NCV68061SNAIT1G : only -18V blocking
+
+Be sure to read the MOSFET selection paragraph in the datasheet :
+* maximum continuous Id > maximum continuous load current
+* maximum Vds > highest differential voltages in the application (60 Vds preferred)
+* maximum Vgs = ±20 V, or a zener must be added
+* maximum body diode current > inrush current (can be > 50A for a 24V power supply and a 2 m lead!)
+* (20mV/ILoad(Nominal)) ≤ Rds(ON) ≤ (50mV/ILoad(Nominal)).  Too small Rds(ON) makes it hard to detect reverse current flow.
+* Vgs_th should be 2 V to 2.5 V
 
  NCV68061SNAIT1G can also be used for reverse polarity protection when configured correctly.  It will continue to block reverse polarity, but they will allow current to flow in both directions when the MOSFETs are turned on.  This is ideal for reverse polarity protection on battery-powered devices, where the battery current needs to flow in both directions (charging and discharging).  See [AND90146/D](https://www.onsemi.com/download/application-notes/pdf/and90146-d.pdf) for details.
 
-## including OVLO
-### External FETs
-* Diodes AP74502, TI LM74502
-
-### All-in-one : eFuse
-#### High voltage
+## All-in-one : eFuse
+### High voltage
 * TPS26600
   * 4.5V - 60 V, max. 2 A
   * reverse current flow blocked
@@ -74,7 +101,7 @@
   * programmable UVLO
   * programmable OVLO
 
-#### Low voltage
+### Low voltage
 * [LM73100](https://www.ti.com/product/LM7310/part-details/LM73100RPWR)
   * Input voltage : 2.7V to 23V
   * reverse current flow blocked
@@ -101,12 +128,3 @@ For zero Iq : LM74610-Q1 Zero IQ Reverse Polarity Protection Smart Diode Control
 ## 2-terminal Linear LED driver
 * OnSemi NSI450xxx series : 45V
 * Diodes AL5809
-
-# Power Distribution Switches, Load Drivers
-* TPS22917
-  * cheap (€0.39)
-  * Vin : 1V to 5.5V
-  * 0.5µA Iq
-  * reverse current blocking (which would require two MOSFETs in back-to-back configuration otherwise)
-  * output discharge
-  * adjustable inrush current
