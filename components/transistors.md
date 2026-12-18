@@ -78,6 +78,9 @@
 * AO3434A : 30V/4A, Vgsth: 2.5V @250µA (<€0.1/pce at LCSC)
 * TSM320N03CX RFG : 30V/5.5A, Vgsth: 0.9V @250µA
 
+## High voltage, medium current
+* DMTH10H032 : 100 V / 26 A, PowerDI3333-8
+
 # PMOS
 ## Low voltage, medium current
 * [JLCPBC Basic Part](https://jlcpcb.com/partdetail/Alpha_OmegaSemicon-AO3401A/C15127) : AO3401A : 30V/4.0A, Vgsth = -0.9V, Igss = 100nA
