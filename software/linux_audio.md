@@ -35,3 +35,7 @@ Volume: front-left: 15267 /  23% / -37.96 dB,   front-right: 15267 /  23% / -37.
 $ pactl set-sink-volume alsa_output.pci-0000_00_1f.3.analog-stereo 51%
 $ pactl set-source-volume alsa_input.pci-0000_00_1f.3.analog-stereo 32%
 ```
+
+# Alsa
+## Disable Microphone AGC
+Run alsamixer, press F6 to select your device, then F5 to show all controls; double-click "Auto Gain Control" to toggle it off and set levels to 0 dB.
