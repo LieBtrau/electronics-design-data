@@ -75,6 +75,8 @@ Place M12 connectors at 45° angles.  That makes it possible to mount T-pieces o
 
 ### Ferrite beads
 * Do not place a ferrite bead between the connector and a TVS.  The surge current will destroy it.
+* Add ferrite bead in the power supply lines of interfaces and transceivers to prevent power supply noise from finding their way out on the IO-lines.
+* When placing ferrite beads in signal lines, always check the inductance.  Better still, put it in the component value : e.g. 1.8 µH/120E
 
 ### Reset lines
 * For MPU applications, it's beneficial to be able to reset peripherals independently, because :
