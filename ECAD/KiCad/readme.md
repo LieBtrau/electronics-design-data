@@ -47,6 +47,7 @@ In KiCad, make sure the paths are set correctly : Preferences → Configure Path
 *.bak
 *.bck
 *.kicad_pcb-bak
+*-backups
 
 # KiCad generated files
 *.erc

@@ -1,0 +1,427 @@
+
+.SUBCKT AP74700   VCP GND EN ANODE GATE CATHODE
+*R1 IN7 0 10K
+E_E12         MIX1 0 N16638328 0 1
+X_S27    IN7 0 ANODE2 N16638350 AP74700-Q1_Startup_S27 
+X_S14    DELAY50 0 N16640674 N16640962 AP74700-Q1_Startup_S14 
+R_R21         N16638328 0  10200k TC=0,0 
+X_S23    VCP IN7 N16638532 N16638594 AP74700-Q1_Startup_S23 
+X_S30    EN+ 0 IN7 VCP AP74700-Q1_Startup_S30 
+X_S28    EN+ 0 IN7 GATE AP74700-Q1_Startup_S28 
+X_U18         ANODE 0 CATHODE 0 TAB 
+X_S22    VCP IN7 VCP N16638532 AP74700-Q1_Startup_S22 
+R_R3         0 N16638434  0.001 TC=0,0 
+R_R20         MIX2 MIX3  12.75K TC=0,0 
+R_R16         GATE N16640268  20 TC=0,0 
+X_S26    IN7 0 ANODE1 N16638328 AP74700-Q1_Startup_S26 
+E_E13         VCAPP 0 VCP 0 1
+R_R22         N16638350 0  10200k TC=0,0 
+R_R19         MIX1 MIX  70K TC=0,0 
+R_R15         GATE N16640962  1 TC=0,0 
+X_S13    VCAPP IN7 N16927189 N16640674 AP74700-Q1_Startup_S13 
+X_S18    VCP IN7 VCP N16638006 AP74700-Q1_Startup_S18 
+X_F5    MIX 0 N16638466 0 AP74700-Q1_Startup_F5 
+E_E10         MIX2 0 N16638350 0 1
+X_U19         ANODE CATHODE 0 GATE GMTAB 
+X_S15    VCAPP ANODE IN7 GATE AP74700-Q1_Startup_S15 
+X_S12    DELAY10 0 N16639958 N16640268 AP74700-Q1_Startup_S12 
+X_S20    EN+ 0 N16638466 N16638434 AP74700-Q1_Startup_S20 
+E_E14         IN7 0 ANODE 0 1
+X_F6    MIX3 0 N16638466 0 AP74700-Q1_Startup_F6 
+E_E15         IN9 0 N16637700 0 1
+X_S17    IN7 0 IN7 VCP AP74700-Q1_Startup_S17 
+R_R23         IN9 IN10  4800k TC=0,0 
+X_S19    EN+ 0 N16638006 N16638466 AP74700-Q1_Startup_S19 
+X_S31    IN7 0 IN7 N16637700 AP74700-Q1_Startup_S31 
+X_S11    VCAPP IN7 IN7 N16639958 AP74700-Q1_Startup_S11 
+*C_C8         0 GATE  0.01p  TC=0,0 
+X_S21    VCP IN7 N16638434 N16638466 AP74700-Q1_Startup_S21 
+I_I5         N16638532 0 DC 5uAdc  
+R_R24         N16637700 0  10200k TC=0,0 
+R_R2         0 N16638594  0.001 TC=0,0 
+R_R25         0 VCAPP  1000k TC=0,0 
+D_D1         GATE N16653382 Dbreak 
+V_V50         N16653382 VCAPP -519.5mVdc
+D_D2         IN7 GATE Dbreak 
+X_U24         VCP IN7 0 N16638466 VCPTAB 
+R_R26         IN7 0  1000000k TC=0,0 
+D_D3         EN+ N16789444 Dbreak 
+X_S32    EN 0 N16789358 EN+ AP74700-Q1_Startup_S32 
+X_S33    EN 0 N16789358 N16789431 AP74700-Q1_Startup_S33 
+X_S34    EN 0 EN+ 0 AP74700-Q1_Startup_S34 
+R_R27         0 N16789431  0.1 TC=0,0 
+I_I2         0 N16789358 DC 2900uAdc  
+C_C2         0 EN+  0.1u  TC=0,0 
+V_V51         N16789444 0 5Vdc
+X_S35    CATHODE IN7 N16793203 DELAY10 AP74700-Q1_Startup_S35 
+X_S37    CATHODE IN7 DELAY10 0 AP74700-Q1_Startup_S37 
+C_C10         0 DELAY10  0.1u  TC=0,0 
+D_D4         DELAY10 N16793289 Dbreak 
+R_R28         0 N16793276  0.1 TC=0,0 
+X_S36    CATHODE IN7 N16793203 N16793276 AP74700-Q1_Startup_S36 
+V_V52         N16793289 0 5Vdc
+I_I6         0 N16793203 DC 30000uAdc  
+D_D5         DELAY50 N16797760 Dbreak 
+C_C11         0 DELAY50  0.1u  TC=0,0 
+R_R29         0 N16797747  0.1 TC=0,0 
+I_I7         0 N16797676 DC 30000uAdc  
+X_S40    IN7 CATHODE DELAY50 0 AP74700-Q1_Startup_S40 
+X_S39    IN7 CATHODE N16797676 N16797747 AP74700-Q1_Startup_S39 
+X_S38    IN7 CATHODE N16797676 DELAY50 AP74700-Q1_Startup_S38 
+V_V53         N16797760 0 5Vdc
+X_S41    IQANODE 0 IQANODE N16815818 AP74700-Q1_Startup_S41 
+X_S42    IQANODE 0 N16820382 N16815857 AP74700-Q1_Startup_S42 
+V_V55         N16815312 -IQANODE 4Vdc
+E_E16         -IQANODE 0 IQANODE N16814296 -3.3
+R_R31         IQ N16815818  8410.63 TC=0,0 
+R_R32         IQ N16815857  8410.63 TC=0,0 
+X_F7    IQ 0 ANODE 0 AP74700-Q1_Startup_F7 
+X_S43    IQANODE 0 N16815312 N16820382 AP74700-Q1_Startup_S43 
+V_V56         N16814296 0 4Vdc
+X_S44    IQANODE 0 N16824692 N16825119 AP74700-Q1_Startup_S44 
+V_V57         N16824692 0 4Vdc
+R_R33         IQ N16825119  50000 TC=0,0 
+X_S45    IQANODE 0 IQANODE N16827534 AP74700-Q1_Startup_S45 
+R_R34         IQ N16827534  2850000 TC=0,0 
+R_R35         IQANODE 0  10k TC=0,0 
+E_E17         N16826710 0 IN7 0 1
+X_S46    EN 0 N16826710 IQANODE AP74700-Q1_Startup_S46 
+R_R36         N16826710 0  10k TC=0,0 
+R_R38         ANODE 0  10000000k TC=0,0 
+X_F8    IN10 0 EN 0 AP74700-Q1_Startup_F8 
+X_U3         VCP IN7 N16893194 0 5VTAB 
+E_E18         ANODE2 0 N16893194 ANODE 1
+X_U2         VCP IN7 N16893204 0 6VTAB 
+E_E19         ANODE1 0 N16893204 ANODE 1
+X_U25         ANODE 0 N16907932 0 SHUTTAB 
+X_S47    EN 0 ANODE N16907932 AP74700-Q1_Startup_S47 
+X_S48    EN 0 N16907932 0 AP74700-Q1_Startup_S48 
+C_C12         VCP ANODE  0.05u  TC=0,0 
+I_I8         0 N16927189 DC 11mAdc  
+R_R39         0 N16927189  10000K TC=0,0 
+*V_V63         N16928625 IN7 605.5mVdc
+
+
+.model Dbreak D Is=1e-14 Cjo=.1pF Rs=.1
+.ends AP74700
+
+.subckt AP74700-Q1_Startup_S27 1 2 3 4  
+S_S27         3 4 1 2 _S27
+RS_S27         1 2 1G
+.MODEL         _S27 sw Roff=0.01 Ron=1E12 VH=0.0V VT=5V 
+.ends AP74700-Q1_Startup_S27
+
+.subckt AP74700-Q1_Startup_S14 1 2 3 4  
+S_S14         3 4 1 2 _S14
+RS_S14         1 2 1G
+.MODEL         _S14 sw Roff=1E12 Ron=0.001 VH=0.0V VT=420.8mV 
+.ends AP74700-Q1_Startup_S14
+
+.subckt AP74700-Q1_Startup_S23 1 2 3 4  
+S_S23         3 4 1 2 _S23
+RS_S23         1 2 1G
+.MODEL         _S23 sw Roff=0.001 Ron=1E12 VH=0.45V VT=12.55 
+.ends AP74700-Q1_Startup_S23
+
+.subckt AP74700-Q1_Startup_F1 1 2 3 4  
+F_F1         3 4 VF_F1 1
+VF_F1         1 2 0V
+.ends AP74700-Q1_Startup_F1
+
+.subckt AP74700-Q1_Startup_S30 1 2 3 4  
+S_S30         3 4 1 2 _S30
+RS_S30         1 2 1G
+.MODEL         _S30 sw Roff=0.001 Ron=1e12 VH=0.0V VT=2 
+.ends AP74700-Q1_Startup_S30
+
+.subckt AP74700-Q1_Startup_S28 1 2 3 4  
+S_S28         3 4 1 2 _S28
+RS_S28         1 2 1G
+.MODEL         _S28 sw Roff=0.001 Ron=1e12 VH=0.0V VT=2 
+.ends AP74700-Q1_Startup_S28
+
+.subckt AP74700-Q1_Startup_S24 1 2 3 4  
+S_S24         3 4 1 2 _S24
+RS_S24         1 2 1G
+.MODEL         _S24 sw Roff=0.001 Ron=1E12 VH=0.0V VT=2.3V 
+.ends AP74700-Q1_Startup_S24
+
+.subckt AP74700-Q1_Startup_F2 1 2 3 4  
+F_F2         3 4 VF_F2 1
+VF_F2         1 2 0V
+.ends AP74700-Q1_Startup_F2
+
+.subckt AP74700-Q1_Startup_S22 1 2 3 4  
+S_S22         3 4 1 2 _S22
+RS_S22         1 2 1G
+.MODEL         _S22 sw Roff=1e12 Ron=0.001 VH=0.45V VT=12.55 
+.ends AP74700-Q1_Startup_S22
+
+.subckt AP74700-Q1_Startup_S26 1 2 3 4  
+S_S26         3 4 1 2 _S26
+RS_S26         1 2 1G
+.MODEL         _S26 sw Roff=0.001 Ron=1E12 VH=0.0V VT=6V 
+.ends AP74700-Q1_Startup_S26
+
+.subckt AP74700-Q1_Startup_S13 1 2 3 4  
+S_S13         3 4 1 2 _S13
+RS_S13         1 2 1G
+.MODEL         _S13 sw Roff=1E12 Ron=0.001 VH=0.0V VT=6.6V 
+.ends AP74700-Q1_Startup_S13
+
+.subckt AP74700-Q1_Startup_S18 1 2 3 4  
+S_S18         3 4 1 2 _S18
+RS_S18         1 2 1G
+.MODEL         _S18 sw Roff=0.001 Ron=1e12 VH=0.45V VT=12.55 
+.ends AP74700-Q1_Startup_S18
+
+.subckt AP74700-Q1_Startup_F5 1 2 3 4  
+F_F5         3 4 VF_F5 1
+VF_F5         1 2 0V
+.ends AP74700-Q1_Startup_F5
+
+.subckt AP74700-Q1_Startup_S25 1 2 3 4  
+S_S25         3 4 1 2 _S25
+RS_S25         1 2 1G
+.MODEL         _S25 sw Roff=1E12 Ron=0.001 VH=0.0V VT=3.9V 
+.ends AP74700-Q1_Startup_S25
+
+.subckt AP74700-Q1_Startup_S15 1 2 3 4  
+S_S15         3 4 1 2 _S15
+RS_S15         1 2 1G
+.MODEL         _S15 sw Roff=0.001 Ron=1E12 VH=0.0V VT=6.6V 
+.ends AP74700-Q1_Startup_S15
+
+.subckt AP74700-Q1_Startup_S12 1 2 3 4  
+S_S12         3 4 1 2 _S12
+RS_S12         1 2 1G
+.MODEL         _S12 sw Roff=1E12 Ron=0.001 VH=0.0V VT=135mV 
+.ends AP74700-Q1_Startup_S12
+
+.subckt AP74700-Q1_Startup_S20 1 2 3 4  
+S_S20         3 4 1 2 _S20
+RS_S20         1 2 1G
+.MODEL         _S20 sw Roff=0.001 Ron=1E12 VH=0.0V VT=2V 
+.ends AP74700-Q1_Startup_S20
+
+.subckt AP74700-Q1_Startup_F6 1 2 3 4  
+F_F6         3 4 VF_F6 1
+VF_F6         1 2 0V
+.ends AP74700-Q1_Startup_F6
+
+.subckt AP74700-Q1_Startup_S17 1 2 3 4  
+S_S17         3 4 1 2 _S17
+RS_S17         1 2 1G
+.MODEL         _S17 sw Roff=0.001 Ron=1e12 VH=0.2V VT=3V 
+.ends AP74700-Q1_Startup_S17
+
+.subckt AP74700-Q1_Startup_S19 1 2 3 4  
+S_S19         3 4 1 2 _S19
+RS_S19         1 2 1G
+.MODEL         _S19 sw Roff=1e12 Ron=0.001 VH=0.0V VT=2 
+.ends AP74700-Q1_Startup_S19
+
+.subckt AP74700-Q1_Startup_S31 1 2 3 4  
+S_S31         3 4 1 2 _S31
+RS_S31         1 2 1G
+.MODEL         _S31 sw Roff=1E12 Ron=0.001 VH=0.0V VT=3.9V 
+.ends AP74700-Q1_Startup_S31
+
+.subckt AP74700-Q1_Startup_S11 1 2 3 4  
+S_S11         3 4 1 2 _S11
+RS_S11         1 2 1G
+.MODEL         _S11 sw Roff=1E12 Ron=0.001 VH=0.0V VT=6.6V 
+.ends AP74700-Q1_Startup_S11
+
+.subckt AP74700-Q1_Startup_S21 1 2 3 4  
+S_S21         3 4 1 2 _S21
+RS_S21         1 2 1G
+.MODEL         _S21 sw Roff=1E12 Ron=0.001 VH=0.45V VT=12.55 
+.ends AP74700-Q1_Startup_S21
+
+.subckt AP74700-Q1_Startup_S32 1 2 3 4  
+S_S32         3 4 1 2 _S32
+RS_S32         1 2 1G
+.MODEL         _S32 sw Roff=1e12 Ron=0.001 VH=0 VT=2 
+.ends AP74700-Q1_Startup_S32
+
+.subckt AP74700-Q1_Startup_S33 1 2 3 4  
+S_S33         3 4 1 2 _S33
+RS_S33         1 2 1G
+.MODEL         _S33 sw Roff=0.001 Ron=1E12 VH=0 VT=2
+.ends AP74700-Q1_Startup_S33
+
+.subckt AP74700-Q1_Startup_S34 1 2 3 4  
+S_S34         3 4 1 2 _S34
+RS_S34         1 2 1G
+.MODEL         _S34 sw Roff=0.001 Ron=1E12 VH=0 VT=2 
+.ends AP74700-Q1_Startup_S34
+
+.subckt AP74700-Q1_Startup_S35 1 2 3 4  
+S_S35         3 4 1 2 _S35
+RS_S35         1 2 1G
+.MODEL         _S35 sw Roff=1e12 Ron=0.001 VH=0 VT=11m 
+.ends AP74700-Q1_Startup_S35
+
+.subckt AP74700-Q1_Startup_S37 1 2 3 4  
+S_S37         3 4 1 2 _S37
+RS_S37         1 2 1G
+.MODEL         _S37 sw Roff=0.001 Ron=1E12 VH=0 VT=11m 
+.ends AP74700-Q1_Startup_S37
+
+.subckt AP74700-Q1_Startup_S36 1 2 3 4  
+S_S36         3 4 1 2 _S36
+RS_S36         1 2 1G
+.MODEL         _S36 sw Roff=0.001 Ron=1E12 VH=0 VT=11m 
+.ends AP74700-Q1_Startup_S36
+
+.subckt AP74700-Q1_Startup_S40 1 2 3 4  
+S_S40         3 4 1 2 _S40
+RS_S40         1 2 1G
+.MODEL         _S40 sw Roff=0.001 Ron=1E12 VH=0 VT=50m 
+.ends AP74700-Q1_Startup_S40
+
+.subckt AP74700-Q1_Startup_S39 1 2 3 4  
+S_S39         3 4 1 2 _S39
+RS_S39         1 2 1G
+.MODEL         _S39 sw Roff=0.001 Ron=1E12 VH=0 VT=50m 
+.ends AP74700-Q1_Startup_S39
+
+.subckt AP74700-Q1_Startup_S38 1 2 3 4  
+S_S38         3 4 1 2 _S38
+RS_S38         1 2 1G
+.MODEL         _S38 sw Roff=1e12 Ron=0.001 VH=0 VT=50m 
+.ends AP74700-Q1_Startup_S38
+
+.subckt AP74700-Q1_Startup_S41 1 2 3 4  
+S_S41         3 4 1 2 _S41
+RS_S41         1 2 1G
+.MODEL         _S41 sw Roff=0.001 Ron=1E12 VH=0.0V VT=4V 
+.ends AP74700-Q1_Startup_S41
+
+.subckt AP74700-Q1_Startup_S42 1 2 3 4  
+S_S42         3 4 1 2 _S42
+RS_S42         1 2 1G
+.MODEL         _S42 sw Roff=1E12 Ron=0.001 VH=0V VT=4V 
+.ends AP74700-Q1_Startup_S42
+
+.subckt AP74700-Q1_Startup_F7 1 2 3 4  
+F_F7         3 4 VF_F7 1
+VF_F7         1 2 0V
+.ends AP74700-Q1_Startup_F7
+
+.subckt AP74700-Q1_Startup_S43 1 2 3 4  
+S_S43         3 4 1 2 _S43
+RS_S43         1 2 1G
+.MODEL         _S43 sw Roff=0.001 Ron=1E12 VH=0V VT=5V 
+.ends AP74700-Q1_Startup_S43
+
+.subckt AP74700-Q1_Startup_S44 1 2 3 4  
+S_S44         3 4 1 2 _S44
+RS_S44         1 2 1G
+.MODEL         _S44 sw Roff=1E12 Ron=0.001 VH=0V VT=5V 
+.ends AP74700-Q1_Startup_S44
+
+.subckt AP74700-Q1_Startup_S45 1 2 3 4  
+S_S45         3 4 1 2 _S45
+RS_S45         1 2 1G
+.MODEL         _S45 sw Roff=1E12 Ron=0.001 VH=0V VT=5V 
+.ends AP74700-Q1_Startup_S45
+
+.subckt AP74700-Q1_Startup_S46 1 2 3 4  
+S_S46         3 4 1 2 _S46
+RS_S46         1 2 1G
+.MODEL         _S46 sw Roff=1E12 Ron=0.001 VH=0.0V VT=3.9V 
+.ends AP74700-Q1_Startup_S46
+
+.subckt AP74700-Q1_Startup_F8 1 2 3 4  
+F_F8         3 4 VF_F8 1
+VF_F8         1 2 0V
+.ends AP74700-Q1_Startup_F8
+
+.subckt AP74700-Q1_Startup_S47 1 2 3 4  
+S_S47         3 4 1 2 _S47
+RS_S47         1 2 1G
+.MODEL         _S47 VSWITCH Roff=0.001 Ron=1E12 VH=0.0V VT=2.3V 
+.ends AP74700-Q1_Startup_S47
+
+.subckt AP74700-Q1_Startup_S48 1 2 3 4  
+S_S48         3 4 1 2 _S48
+RS_S48         1 2 1G
+.MODEL         _S48 VSWITCH Roff=1E12 Ron=0.001 VH=0.0V VT=2.3V 
+.ends AP74700-Q1_Startup_S48
+
+
+
+.SUBCKT tab   VC+ VC- IOUT+ IOUT-
+G1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} =
++(0,0)
++(3.9,0)
++(3.91, 1.3E-6)
++(12,2E-6)
++(60, 3.6E-6)
++(61, 3.6E-6)
+.ENDS 
+
+.SUBCKT gmtab   VC+ VC- IOUT+ IOUT-
+R1 VC+ VC- 200000000
+G1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} =
++(-11.1e-3,0e-6)
++(-11e-3,-25e-6)
++(8e-3,-0.9e-6)
++(19e-3,-0.9e-6)
++(30e-3,18e-6)
++(40e-3,40e-6)
++(45e-3,60e-6)
++(50e-3,120e-6)
++(50.1e-3,0e-6)
+.ENDS 
+
+.SUBCKT vcptab   VC+ VC- IOUT+ IOUT-
+G1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} =
++(0,380e-6)
++(2,350e-6)
++(4,312e-6)
++(6,260e-6)
++(8,220e-6)
++(10,170e-6)
++(12,110e-6)
+
+.ENDS  
+
+.SUBCKT 6Vtab   VC+ VC- VOUT+ VOUT-
+E1 VOUT+ VOUT- TABLE {(V(VC+,VC-))} =
++(0,6.6)
++(6,6)
++(12,5.4)
+.ENDS
+
+.SUBCKT 5Vtab   VC+ VC- VOUT+ VOUT-
+E1 VOUT+ VOUT- TABLE {(V(VC+,VC-))} =
++(0,5.5)
++(6,5)
++(12,4.7)
+.ENDS
+
+.SUBCKT shuttab   VC+ VC- IOUT+ IOUT-
+G1 IOUT+ IOUT- TABLE {(V(VC+,VC-))} =
++(0,0)
++(3.9,0)
++(3.91,0.29e-6)
++(9.467,0.8076e-6)
++(17.43479,1.54781e-6)
++(22.19117,1.97212e-6)
++(26.31606,2.36991e-6)
++(29.68852,2.68573e-6)
++(32.08015,2.91958e-6)
++(34.49865,3.16066e-6)
++(36.98433,3.40898e-6)
++(39.6178,3.67417e-6)
++(42.70811,3.98999e-6)
++(45.2744,4.24796e-6)
++(48.04224,4.53002e-6)
++(51.29378,4.86513e-6)
++(54.02131,5.1472e-6)
++(57.03099,5.45338e-6)
++(59.85257,5.74268e-6)
+.ENDS
