@@ -42,7 +42,7 @@
 	)
 	(tbtext "Name: ${PROJECTNAME}\nLink: ${PROJECTURL}\nCode: ${PROJECTID}"
 		(name "")
-		(pos 90.17 107.95 ltcorner)
+		(pos 90.805 107.95 ltcorner)
 		(font
 			(face "Carlito")
 		)
@@ -500,8 +500,8 @@
 	)
 	(line
 		(name "")
-		(start 100.7872 24.8158)
-		(end 100.7872 3.2258)
+		(start 99.5172 24.8158)
+		(end 99.5172 3.2258)
 	)
 	(line
 		(name "")
@@ -532,7 +532,7 @@
 	)
 	(tbtext "IPN : PCB-${PROJECTID}${BOARDID}${BRANCHID}-${REQID}${REVID}00\n"
 		(name "")
-		(pos 90.17 114.935 ltcorner)
+		(pos 90.805 114.935 ltcorner)
 		(font
 			(face "Carlito")
 		)
@@ -547,7 +547,7 @@
 	)
 	(tbtext "IPN : PBA-${PROJECTID}${BOARDID}${BRANCHID}-${REQID}${REVID}${VARIANT}${VARREV}\nID: ${VARIANT}		Revision: ${REVID} 		Git: ${GIT_COMMIT_HASH}"
 		(name "")
-		(pos 90.17 120.65 ltcorner)
+		(pos 90.805 120.65 ltcorner)
 		(font
 			(face "Carlito")
 		)
