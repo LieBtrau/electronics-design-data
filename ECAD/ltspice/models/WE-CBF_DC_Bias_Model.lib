@@ -1,0 +1,60 @@
+**************************************************
+* Manufacturer:           Wurth Elektronik 
+* Kinds:                  High Speed Inductor
+* Matchcode:              WE-CBF
+* Library Type:           LTspice
+* Version:                rev25a
+* Created/modified by:    Ella 
+* Date and Time:          2025-12-18
+* Team:                   eiSos EDA Service  
+* Contact:                libraries@we-online.com
+**************************************************
+* Copyright(C) 2025 Würth Elektronik eiSos GmbH & Co. KG
+* All Rights Reserved.
+**************************************************
+* Disclaimer: While Würth Elektronik eiSos has made every reasonable effort to ensure the accuracy
+* of the simulation models provided, Würth Elektronik eiSos does not guarantee the exemption of error on
+* the simulation models, nor does Würth Elektronik eiSos guarantee that the simulation model is current.
+* Würth Elektronik eiSos reserves the right to make any adjustments at any time without notice.
+* Würth Elektronik eiSos expressly disclaims all implied warranties regarding this simulation model.
+**************************************************
+*
+* This ia a Current Dependent Model
+*
+**************************************************
+.subckt 0805_742792030_30ohm_DC 1 2 
+B1 1 2 I=V(1,2)/(-19.719*ATAN(0.53749*(abs(I(B1))+abs(I(L1))+Abs(I(C1))))+42.966)
+C1 1 2 Q=1p*X*((2.7676+(abs(I(B1))+abs(I(L1))+abs(I(C1))))/(3.9527+0.25368*(abs(I(B1))+abs(I(L1))+abs(I(C1)))*(abs(I(B1))+abs(I(L1))+abs(I(C1))))+0.1224*(abs(I(B1))+abs(I(L1))+abs(I(C1))))
+L1 1 2 Flux=x*(0.56921E-07*EXP(-0.15676*(abs(I(B1))+abs(I(L1))+abs(I(C1)))-0.98542*Sqrt((abs(I(B1))+abs(I(L1))+abs(I(C1)))))+0.18878E-09*(abs(I(B1))+abs(I(L1))+abs(I(C1))))
+.ends 0805_742792030_30ohm_DC
+************
+.subckt 1206_742792113_120ohm_DC 1 2 
+B1 1 2 I=V(1,2)/(-2.1786*(abs(I(B1))+abs(I(L1))+abs(I(C1)))*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))+16.336*(abs(I(B1))+abs(I(L1))+abs(I(C1)))*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))-47.775*(abs(I(B1))+abs(I(L1))+abs(I(C1)))+140.86)
+C1 1 2 Q=x*(-6.41527E-16*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))+0.000000000000299755)
+L1 1 2 FLux=x*(0.000000382*EXP(0.0083835*(abs(I(B1))+abs(I(L1))+Abs(I(C1)))+-1.7766*sqrt((abs(I(B1))+abs(I(L1))+Abs(I(C1))))))
+.ends 1206_742792113_120ohm_DC
+************
+.subckt 0603_742792693_2200ohm_DC 1 2
+C1 1 2 Q=X*({(0.68002*TAN(-1461.2*(abs(I(B1))+abs(I(C1))+abs(I(L1)))+36.112)+602.69)*1f})
+L1 1 2 Flux=x*((SQRT(2.7222+2462800*((abs(I(B1))+abs(I(C1))+abs(I(L1)))+0.0011027)*((abs(I(B1))+abs(I(C1))+abs(I(L1)))+0.0011027))-1574.6*(abs(I(B1))+abs(I(C1))+abs(I(L1))))*1u)
+B1 1 2 I=V(1,2)/((3.803+6336100000*(abs(I(B1))+abs(I(C1))+abs(I(L1))))/(1+2247900000*(abs(I(B1))+abs(I(C1))+abs(I(L1)))+953960000*(abs(I(B1))+abs(I(C1))+abs(I(L1)))*(abs(I(B1))+abs(I(C1))+abs(I(L1))))*1k)
+.ends 0603_742792693_2200ohm_DC
+************
+.subckt 1806_74279246_1000ohm_DC 1 2
+B1 1 2 I=V(1,2)/(0.59619E+02*SIN(0.20921E+01*(abs(I(B1))+abs(I(L1))+abs(I(C1)))+(-0.31428E+01))+0.93564E+03)
+C1 1 2 Q=1p*x*(SQRT(0.11753E+01-(-0.62195E+00)*PWR(((abs(I(B1))+abs(I(L1))+abs(I(C1)))-0.90680E+00),2))+(-0.86473E-01)*PWR((abs(I(B1))+abs(I(L1))+abs(I(C1))),2))
+L1 1 2 FLux=1n*x*((0.18888E-01+(abs(I(B1))+abs(I(L1))+abs(I(C1))))/(0.63929E-05+0.70939E-02*PWR((abs(I(B1))+abs(I(L1))+abs(I(C1))),2))+0.45414E+02)
+.ends 1806_74279246_1000ohm_DC
+************
+.subckt 1206_742792118_600ohm_DC 1 2 
+B1 1 2 I=V(1,2)/(0.17483E+03*EXP(-.14947E+02*(abs(I(B1))+abs(I(L1))+abs(I(C1)))+0.17423E+01*PWR((abs(I(B1))+abs(I(L1))+abs(I(C1))),0.5))+0.53744E+03)
+C1 1 2 Q=1p*X*(0.50110E+00*EXP(-.13122E+02*EXP(-.17436E+01*(abs(I(B1))+abs(I(L1))+abs(I(C1)))))+0.18709E+01)
+L1 1 2 Flux=1n*X*(1/(0.946701E-02*(abs(I(B1))+abs(I(L1))+abs(I(C1)))+0.403818E-03))
+.ends 1206_742792118_600ohm_DC
+************
+.subckt 1206_742792145_50ohm_DC 1 2 
+B1 1 2 I=V(1,2)/((0.28943E+01 +(abs(I(B1))+abs(I(L1))+abs(I(C1))))/(0.47496E-01+0.30094E-01*(abs(I(B1))+abs(I(L1))+abs(I(C1))))-.43505E-01*PWR((abs(I(B1))+abs(I(L1))+abs(I(C1))),2))
+C1 1 2 Q=1p*X*(SQRT(0.23819E-01+.69347E-02*PWR(((abs(I(B1))+abs(I(L1))+abs(I(C1)))-0.36856E+01),2))+0.15085E+00)
+L1 1 2 Flux=1n*X*((0.14550E+03+0.12306E+03*(abs(I(B1))+abs(I(L1))+abs(I(C1))))/(1+0.24514E+01*(abs(I(B1))+abs(I(L1))+abs(I(C1)))+0.28033E+01*PWR((abs(I(B1))+abs(I(L1))+abs(I(C1))),2)))
+.ends 1206_742792145_50ohm_DC
+************

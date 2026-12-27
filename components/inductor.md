@@ -131,8 +131,8 @@ Applications of ferrite cores: EMI suppression, RF transformers
 Trilogy of inductors, section "applications" explains where to use what ferrite bead.  The older version of the book on archive.org shows which component values to use.
 
 ## Low current power rails and analog signals
-* WE 742792662 : 0603, 1kOhm, 100MHz, 830mA, 300mohm (LCSC C304312)
-  * unsuitable for fast edges : 4.8µH at 5MHz, 3.7µH at 10MHz : this really distorts the signal
+* WE 742792662 : 0603, 1kOhm @ 100MHz, 3.7µH at 10MHz, 830mA, 300mohm (LCSC C304312)
+  * unsuitable for fast edges : 4.8µH at 5MHz,  : this really distorts the signal
   * use on low current power rails for analog signals
 
 ## Digital signals
@@ -144,9 +144,8 @@ Trilogy of inductors, section "applications" explains where to use what ferrite 
 
 ## Medium current, for power rails
 * WE 742792625 : 0603, 100ohm, 100MHz, 2.0A, 50mohm
-* WE 742792651 : 0603, 600ohm, 100MHz, 1.0A, 50mohm 
+* WE-CBF 742792651 : 0603, 1.43 µH @ 10 MHz, 600ohm @ 100MHz, 1.0A, 50mohm 
   * (used on [WE's Filter Stick USB2.0](https://www.we-online.com/en/components/products/EMC_FILTER_BAGS_STICKS_USB_2_0_TYPA_FILTERSTICK))
-  * probably under-rated : at 0A : 89ohm at 10MHz, at 1A: 5ohm at 10MHz
 * Fair-Rite 2512061217Y5 : 1206
 * Laird HI1206P121R-10 : 1206
 * Pulse PE-1206PFB121ST : 1206
