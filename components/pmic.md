@@ -43,12 +43,23 @@
   * probably FFF-alternative is ISL28022
 
 # Power Distribution Switches, Load Switch
+## USB load switch
+* AP22653W6 (LCSC C2158037)
+  * adjustable current limit
+  * slew rate controlled internally
+  * reverse current blocking
+  * over current, over temperature, short-circuit protections
+  * positive enable logic
+  * alternative : TPS2553DDBVR (LCSC C521201), AP2553, RT9728BHGE
+
+## Ultra low power
 * TPS22917
   * cheap (€0.39)
   * Vin : 1V to 5.5V
   * 2 A
   * 0.5µA Iq ON, 10 nA OFF
-  * reverse current blocking, no input reverse polarity protection
+  * reverse current blocking
+  * no input reverse polarity protection
   * output discharge
   * inrush current control
 
@@ -60,7 +71,7 @@
   * 1.5 A 
   * input polarity protected
   * low quiescent current (150nA @ 25 °C, 300 nA over full T-range)
-  * inrush current control
+  * no inrush current control
 
   Tie /CE low for reverse polarity protection, but allow for current flow in both directions.  When /CE is high, the device behaves like a normal ideal diode, blocking reverse current flow.
 
