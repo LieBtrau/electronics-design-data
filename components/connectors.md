@@ -152,7 +152,9 @@ A BNC telescopic antenna is probably also sturdier than an SMA one and doesn't d
 
 # Board to board 
 ## Rectangular connectors
-2.00 mm and 2.54 mm are still cheap, abundant and available in multiple mating heights
+2.00 mm and 2.54 mm are still cheap, abundant and available (HCTL, Yxcon) in multiple mating heights
+
+
 
 ### 1.27 mm
 1.27 mm is even more common, but might not allow for bottom entry.  
@@ -164,6 +166,20 @@ For 7 mm board-to-board stacking.  Might use [M3x7+6 standoff](https://www.lcsc.
 * [female sockets](https://www.lcsc.com/category/793.html)
   * 1.27 mm : typ. height : 4.6 mm
     * 2x6p : [LCSC C41397115](https://www.lcsc.com/product-detail/C41397115.html)
+
+### 2.00 mm
+For 7 mm board-to-board stacking, same as 1.27 mm pitch.  So 1.27 mm pitch is preferred for standard height because of the smaller footprint.  2.00 mm pitch male headers might however offer more options for other mating lengths.
+
+* Typical male insulation height : THT: 2.0 mm | SMD : 2.5 mm
+* Typical male mating length : 3.9 mm
+* Typical female height : 4.3 mm (no cheap variation here, or use Samtec)
+
+### 2.54 mm
+For 12 mm board-to-board stacking
+
+* Typical male insulation height : THT : 2.5 mm, SMD : 3.2 mm
+* Typical male mating length : 6.0 mm
+* Typical female height : THT & SMD : 8.50 mm
 
 ## Edge connectors
 36p PCIe-X1 connectors (e.g. 10018784-10200TLF) : 
