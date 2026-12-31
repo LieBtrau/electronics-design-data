@@ -35,7 +35,6 @@ You generally need extra mechanical ways to fix your boards, such as card guides
 * [Dongguan Bozhong New Energy Materials Co., Ltd. , DGBZ or BZXC](https://www.dgbzxny.com)
 * [Shenzhen Yiyuan Technology Co., Ltd.](https://www.yiyuanxny.com/en-US/)
 
-
 ### Hex standoff male-female
 * Shuntian (on LCSC)
   * Shuntian M3x10+6Cu (LCSC Part#: C551322)
@@ -46,3 +45,24 @@ You generally need extra mechanical ways to fix your boards, such as card guides
 size width 106 mm, height 55 mm is popular
 * [length 100 mm](https://nl.aliexpress.com/item/1005007731109547.html)
 * [length 150 mm](https://nl.aliexpress.com/item/1005008727122160.html)
+
+## JLCMC
+see [Aluminum-Box](https://jlcmc.com/product/U01/Aluminum-Box)
+* [K19-5423-H6-L80](https://jlcmc.com/product/b/U01/BR9198/aluminum-box-jlc-54-23-80-monolithic)
+  * PCB 51 mm wide, 2 PCB slots, Monolithic 54mm*23mm*80mm
+  * 2x M3-screws
+  * 1.4 mm wall thickness
+  * 12.40 mm inter PCB distance, 2mm above top PCB, 2mm below bottom PCB
+* [K13-5021-H7-L80](https://jlcmc.com/product/b/U01/BR9249/aluminum-box-jlc-50-21-80-monolithic)
+  * PCB 47.5mm wide, 2 PCB slots, Monolithic 50mm*21mm
+  * 4x M2-screws
+  * 1.3 mm wall thickness
+  * 11.20 mm inter PCB distance, 2.80 mm above top PCB, 2.80 mm below bottom PCB
+* [K12-5020-H7-L80](https://jlcmc.com/product/b/U01/BR9219/aluminum-box-jlc-50-20-80mm-split)
+  * PCB 47.5 mm wide, 2 PCB slots, Split 50mm*20mm (only held together by front- and back panel)
+  * wall thickness only 1.1 mm
+  * M2 screws
+* [K9-4423-H7-L65](https://jlcmc.com/product/b/U01/BR9220/aluminum-box-jlc-44-23-65-monolithic)
+  * PCB 40 mm wide, 1 PCB slot, Monolithic 44mm*23mm*65mm
+  * 15.50 mm from top of PCB to "ceiling" inside housing
+  * only 1 slot, so mounting of top PCB can be freely chosen to match mating height of board-to-board connector.
