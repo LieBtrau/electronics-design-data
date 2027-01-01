@@ -1,3 +1,17 @@
+# Audacity
+## Record desktop audio
+[Recording desktop audio](https://www.audacityteam.org/manual/recording-desktop-audio/), select "Linux" tab
+1. `sudo apt install pavucontrol`
+2. In Audacity → Audio Setup
+  * set Host to **ALSA**
+  * set Recording Device to **pulse**
+  * Click on the microphone and select "Silent Monitoring"
+3. Open Pavucontrol : In the Capture from dropdown next to Audacity, select the Monitor of entry for the device the application you want to record plays through, typically **Monitor of Built-in Audio Analog Stereo**.  This will only be visible when microphone monitoring is active in Audacity.
+4. Start playback in the application you want to record.
+5. Drag the volume slider on the Recording tab until Audacity’s meter peaks below 0 dB. Around −6 dB is a good level.
+6. Close `pavucontrol`
+7. Audacity : disable "Silent Monitoring", or the recording feeds back into itself.
+
 # AudMeS
 already in Ubuntu package manager
 
