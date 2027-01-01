@@ -29,6 +29,8 @@
         * featured by [Great Scott Gadgets](https://youtu.be/kcmpGbR6xZc)
         * much simpler firmware implementation than FUSB302
         * needs access to USB-data pins
+* Hynetek HUSB238
+    * [Adafruit HUSB238 USB Type C Power Delivery Breakout](https://learn.adafruit.com/adafruit-husb238-usb-type-c-power-delivery-breakout?view=all)
 * Infineon
     * [CYPD3177-24LQXQ](https://jlcpcb.com/partdetail/3345638-CYPD317724LQXQ/C2959321)
        * no programming needed.  Voltage can be set by resistors.
